@@ -1,4 +1,4 @@
-const Teoria = (props) => {
+const Teoria = ({cursoProps, comisionProps}) => {
   return (
     <section>
       <h2>Teoria de React</h2>
@@ -43,7 +43,7 @@ const Teoria = (props) => {
         automáticamente en la interfaz de usuario.</p>
         <h2>Práctica de Props</h2>
         <div className="alert alert-primary" role="alert">
-           Comisión {props.comisionProps} - Curso: {props.cursoProps}
+           Comisión {comisionProps} - Curso: {cursoProps}
         </div>
     </section>
   );
