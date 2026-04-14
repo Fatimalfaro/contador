@@ -1,4 +1,5 @@
 import Teoria from "./components/Teoria"
+import Contador from "./components/Contador"
 
 function App() {
  //aqui va la logica del componente si la tuviera
@@ -11,6 +12,8 @@ function App() {
       {/*Aqui va el maquetado del componente*/}
       <h1 className="text-center">Práctica de React</h1>
       <Teoria comisionProps={comision} cursoProps={curso} property={'prueba'}></Teoria>
+      <Contador />
+
     </main>
     
   )
